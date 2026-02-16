@@ -1,0 +1,433 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SoftSkin - Learn. Improve. Grow.</title>
+    <!-- Bootstrap 5 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <!-- Bootstrap Icons -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" href="assets/favicon.png">
+</head>
+
+<body>
+
+    <!-- Top Navbar -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-primary-green fixed-top border-bottom py-3">
+        <div class="container">
+            <a class="navbar-brand fw-bold fs-3" href="#">SoftSkin</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-5">
+                    <li class="nav-item"><a class="nav-link px-3" href="#">Learn</a></li>
+                    <li class="nav-item"><a class="nav-link px-3" href="#">Explore</a></li>
+                    <li class="nav-item"><a class="nav-link px-3" href="#">Contact</a></li>
+                </ul>
+                <ul class="navbar-nav ms-auto align-items-center">
+                    <li class="nav-item px-2"><a class="nav-link" href="#"><i class="bi bi-cart"></i> <span
+                                class="d-lg-none">Cart</span></a></li>
+                    <li class="nav-item px-2"><a class="nav-link fw-medium" href="#"><i class="bi bi-globe"></i> EN</a>
+                    </li>
+                    <li class="nav-item dropdown px-2">
+                        <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown">
+                            Logged in as Samer
+                        </a>
+                        <ul class="dropdown-menu">
+                            <li><a class="dropdown-item" href="#">Profile</a></li>
+                            <li><a class="dropdown-item" href="#">Settings</a></li>
+                            <li>
+                                <hr class="dropdown-divider">
+                            </li>
+                            <li><a class="dropdown-item" href="#">Logout</a></li>
+                        </ul>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero-section">
+        <div class="container-fluid p-0">
+            <div class="position-relative">
+                <img src="assets/BANNER1.JPG" class="img-fluid w-100 hero-img" alt="Hero Banner">
+                <div class="hero-overlay position-absolute top-0 start-0 w-100 h-100 d-flex align-items-center">
+                    <div class="container">
+                        <div class="row">
+                            <div class="col-md-6 offset-md-6 text-dark text-center text-md-start">
+                                <h1 class="display-4 fw-bold">Learn. Improve. Grow.</h1>
+                                <p class="lead">Build your skills through job-ready programs and earn your certification
+                                    to propel your career.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Search & Filter Section -->
+    <section class="py-5 bg-white">
+        <div class="container text-center">
+            <h2 class="mb-4">Explore our courses catalogue</h2>
+            <div class="row justify-content-center">
+                <div class="col-md-6">
+                    <div class="input-group mb-4 shadow-sm rounded-pill overflow-hidden bg-white">
+                        <input type="text" class="form-control border-0 py-3 px-4" placeholder="Search course catalog">
+                        <button class="btn btn-link text-secondary" type="button"><i class="bi bi-search"></i></button>
+                    </div>
+                </div>
+            </div>
+            <div class="d-flex flex-wrap justify-content-center gap-2 mb-5">
+                <button class="btn btn-pill-success">Recent Courses</button>
+                <button class="btn btn-pill-outline">Featured category</button>
+                <button class="btn btn-pill-outline">Recent Courses</button>
+            </div>
+            <div class="d-flex justify-content-between align-items-center border-bottom pb-3">
+                <h3 class="fw-bold mb-0">Recent Courses</h3>
+                <p class="mb-0 text-muted fst-italic me-auto ms-4 d-none d-md-block"
+                    style="max-width: 500px; text-align: left; font-size: 0.9rem;">
+                    Stay ahead of the curve with our latest course offerings. From advanced formulation techniques to
+                    clinical dermatology insights, we provide everything you need to succeed in the beauty industry.
+                </p>
+                <button class="btn btn-outline-dark rounded-pill px-4">View all courses</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Course Cards Section -->
+    <section class="py-5 pb-0 bg-white position-relative">
+        <div class="container">
+            <div class="row g-4 justify-content-center">
+                <!-- Card 1 -->
+                <div class="col-md-3">
+                    <div class="card h-100 border-0 shadow-sm rounded-4 overflow-hidden">
+                        <div class="position-relative">
+                            <img src="assets/soap_flavours.jpg" class="card-img-top" alt="Course"
+                                style="height: 180px; object-fit: cover;">
+                            <span
+                                class="badge bg-warning text-dark position-absolute top-0 start-0 m-2 rounded-pill px-3">Free
+                                Subscription</span>
+                        </div>
+                        <div class="card-body">
+                            <div class="d-flex align-items-center mb-3">
+                                <img src="assets/success_story_icon1__.png" class="rounded-circle me-2" width="40"
+                                    height="40" alt="Avatar">
+                                <div>
+                                    <small class="text-muted d-block" style="font-size: 0.7rem;">Instructor</small>
+                                    <small class="fw-bold">Dr. Harald Helfeger</small>
+                                </div>
+                            </div>
+                            <h5 class="card-title fw-bold">Organic Skincare Mastery</h5>
+                            <p class="card-text text-muted small">Learn the fundamentals of creating natural soaps and
+                                skincare products from scratch using botanical ingredients.</p>
+                            <button
+                                class="btn btn-success-custom w-100 rounded-pill d-flex justify-content-between align-items-center">
+                                Course details <i class="bi bi-chevron-right fs-small"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+                <!-- Card 2 -->
+                <div class="col-md-3">
+                    <div class="card h-100 border-0 shadow-sm rounded-4 overflow-hidden">
+                        <img src="assets/soap_flavours.jpg" class="card-img-top" alt="Course"
+                            style="height: 180px; object-fit: cover;">
+                        <div class="card-body">
+                            <div class="d-flex align-items-center mb-3">
+                                <img src="assets/success_story_icon1__.png" class="rounded-circle me-2" width="40"
+                                    height="40" alt="Avatar">
+                                <div>
+                                    <small class="text-muted d-block" style="font-size: 0.7rem;">Instructor</small>
+                                    <small class="fw-bold">Dr. Harald Helfeger</small>
+                                </div>
+                            </div>
+                            <h5 class="card-title fw-bold">Aromatherapy Business</h5>
+                            <p class="card-text text-muted small">An essential guide for understanding skin health and
+                                common clinical conditions in modern cosmetic science.</p>
+                            <div class="d-flex justify-content-end align-items-center mb-3">
+                                <span class="fw-bold fs-5">$149</span>
+                            </div>
+                            <button
+                                class="btn btn-outline-secondary w-100 rounded-pill d-flex justify-content-between align-items-center">
+                                Course details <i class="bi bi-chevron-right fs-small"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+                <!-- Card 3 -->
+                <div class="col-md-3">
+                    <div class="card h-100 border-0 shadow-sm rounded-4 overflow-hidden">
+                        <img src="assets/soap_flavours.jpg" class="card-img-top" alt="Course"
+                            style="height: 180px; object-fit: cover;">
+                        <div class="card-body">
+                            <div class="d-flex align-items-center mb-3">
+                                <img src="assets/success_story_icon1__.png" class="rounded-circle me-2" width="40"
+                                    height="40" alt="Avatar">
+                                <div>
+                                    <small class="text-muted d-block" style="font-size: 0.7rem;">Instructor</small>
+                                    <small class="fw-bold">Dr. Harald Helfeger</small>
+                                </div>
+                            </div>
+                            <h5 class="card-title fw-bold">Clinical Dermatology Intro</h5>
+                            <p class="card-text text-muted small">How to scale your handmade soap business into a
+                                full-scale aromatherapy brand with professional marketing.</p>
+                            <div class="d-flex justify-content-end align-items-center mb-3">
+                                <span class="text-muted text-decoration-line-through me-2 small">$399</span>
+                                <span class="fw-bold fs-5">$299</span>
+                            </div>
+                            <button
+                                class="btn btn-outline-secondary w-100 rounded-pill d-flex justify-content-between align-items-center">
+                                Course details <i class="bi bi-chevron-right fs-small"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+    </section>
+
+    <!-- Beauty Products Section -->
+    <section class="products-section">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-6">
+                    <h2 class="display-5 fw-bold mb-4">Beauty products of your own!</h2>
+                    <p class="text-muted mb-4" style="max-width: 450px;">Lorem ipsum dolor sit amet, consectetur
+                        adipiscing elit, sed do eiusmod
+                        tempor incididunt ut labore et dolore magna aliqua.</p>
+                </div>
+                <div class="col-lg-6">
+                    <div class="row mb-2">
+                        <div class="col-md-6">
+                            <ul class="list-unstyled mb-0">
+                                <li class="mb-3 d-flex align-items-center"><i class="bi bi-check-circle-fill me-2"></i>
+                                    Natural and organic ingredients</li>
+                                <li class="mb-3 d-flex align-items-center"><i class="bi bi-check-circle-fill me-2"></i>
+                                    Clinically tested formulas
+                                </li>
+                                <li class="mb-3 d-flex align-items-center"><i class="bi bi-check-circle-fill me-2"></i>
+                                    Eco-friendly packaging</li>
+                            </ul>
+                        </div>
+                        <div class="col-md-6">
+                            <ul class="list-unstyled mb-0">
+                                <li class="mb-3 d-flex align-items-center"><i class="bi bi-check-circle-fill me-2"></i>
+                                    Expert dermatological advice
+                                </li>
+                                <li class="mb-3 d-flex align-items-center"><i class="bi bi-check-circle-fill me-2"></i>
+                                    Personalized skincare plans</li>
+                                <li class="mb-3 d-flex align-items-center"><i class="bi bi-check-circle-fill me-2"></i>
+                                    24/7 student support</li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="text-end mt-2 pe-md-5">
+                        <button class="btn btn-secondary-custom rounded-pill">Read more</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Track Record Section -->
+    <section class="py-5 track-record-section">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-md-5 text-center">
+                    <div class="position-relative d-inline-block">
+                        <img src="assets/10years.png" class="img-fluid" alt="10 Years" style="max-height: 250px;">
+                        <img src="assets/leaf.png" class="position-absolute"
+                            style="bottom: 20px; right: -20px; width: 60px;" alt="Leaf">
+                    </div>
+                </div>
+                <div class="col-md-3">
+                    <div class="d-flex align-items-center mb-4">
+                        <div class="stat-icon me-3">
+                            <img src="assets/leaf.png" alt="Leaf" width="25">
+                        </div>
+                        <div>
+                            <h3 class="fw-bold mb-0">2K</h3>
+                            <p class="text-muted mb-0 small">New products</p>
+                        </div>
+                    </div>
+                    <div class="d-flex align-items-center mb-4">
+                        <div class="stat-icon me-3">
+                            <img src="assets/leaf.png" alt="Leaf" width="25">
+                        </div>
+                        <div>
+                            <h3 class="fw-bold mb-0">100K</h3>
+                            <p class="text-muted mb-0 small">Students</p>
+                        </div>
+                    </div>
+                    <div class="d-flex align-items-center mb-4">
+                        <div class="stat-icon me-3">
+                            <img src="assets/leaf.png" alt="Leaf" width="25">
+                        </div>
+                        <div>
+                            <h3 class="fw-bold mb-0">10K</h3>
+                            <p class="text-muted mb-0 small">Certifications</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <h2 class="text-success-light fw-bold mb-3">Impressive track record</h2>
+                    <p class="text-muted small">Our programs are designed by industry experts to provide you with the
+                        most up-to-date knowledge in botanical skincare and cosmetic formulation.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Success Stories -->
+    <section class="py-5 success-stories-section">
+        <div class="container text-center">
+            <h2 class="mb-5 text-muted fw-normal" style="font-size: 1.5rem;">SoftSkin Success Stories</h2>
+            <div class="row g-4 text-start">
+                <!-- Story 1 -->
+                <div class="col-md-6">
+                    <div class="shadow-sm p-4 h-100 bg-transparent d-flex align-items-center">
+                        <img src="assets/success_story_icon1__.png" class="rounded-circle me-4" width="120" height="120"
+                            style="object-fit: cover;" alt="Success Story">
+                        <div>
+                            <h5 class="fw-bold mb-1" style="font-size: 1rem;">Professional Formulation Journey</h5>
+                            <p class="text-muted small mb-2">Joining SoftSkin changed my perspective on skincare. I now
+                                have my own successful line of botanical products and the confidence to grow my business
+                                every day.</p>
+                            <a href="#"
+                                class="text-dark fw-bold small text-decoration-none border-bottom border-dark">read
+                                more</a>
+                        </div>
+                    </div>
+                </div>
+                <!-- Story 2 -->
+                <div class="col-md-6">
+                    <div class="shadow-sm p-4 h-100 bg-transparent d-flex align-items-center">
+                        <img src="assets/success_story_icon1__.png" class="rounded-circle me-4" width="120" height="120"
+                            style="object-fit: cover;" alt="Success Story">
+                        <div>
+                            <h5 class="fw-bold mb-1" style="font-size: 1rem;">Career Changing Experience</h5>
+                            <p class="text-muted small mb-2">Thanks to the in-depth courses, I was able to transition
+                                from a hobbyist to a certified expert. The community support and expert tutors are truly
+                                world-class.</p>
+                            <a href="#"
+                                class="text-dark fw-bold small text-decoration-none border-bottom border-dark">read
+                                more</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="py-5">
+        <div class="container">
+            <div class="row g-5">
+                <div class="col-md-5">
+                    <h2 class="fw-bold mb-4">Get in touch</h2>
+                    <p class="text-muted mb-5">Have any questions about our curriculum or enrollment? Drop us a message
+                        and our team will get back to you within 24 hours.</p>
+                    <div class="mb-4">
+                        <h6 class="fw-bold mb-1">Address</h6>
+                        <p class="text-muted">xxx.xx.xxx.xx</p>
+                    </div>
+                    <div>
+                        <h6 class="fw-bold mb-1">Phone</h6>
+                        <p class="text-muted">xxx.xx.xxx.xx</p>
+                    </div>
+                </div>
+                <div class="col-md-7">
+                    <form>
+                        <div class="mb-4">
+                            <input type="text" class="form-control border-0 py-3 bg-white form-input-shadow"
+                                placeholder="Enter your name">
+                        </div>
+                        <div class="mb-4">
+                            <input type="email" class="form-control border-0 py-3 bg-white form-input-shadow"
+                                placeholder="Your email address">
+                        </div>
+                        <div class="mb-4">
+                            <textarea class="form-control border-0 py-3 bg-white form-input-shadow" rows="5"
+                                placeholder="Comments"></textarea>
+                        </div>
+                        <div class="text-end">
+                            <button type="submit" class="btn btn-success-custom rounded-pill px-5">Send</button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Partners Bar -->
+    <div class="py-5 border-top border-bottom bg-white px-0">
+        <div class="container-fluid p-0 text-center">
+            <img src="assets/dot_media.png" height="120" class="w-100 object-fit-contain" style="max-height: 120px;"
+                alt="Partner">
+        </div>
+    </div>
+
+
+    <!-- Footer -->
+    <footer class="bg-dark-green text-white py-5">
+        <div class="container">
+            <div class="row mb-5">
+                <div class="col-md-3">
+                    <h6 class="fw-bold mb-4">COMPANY</h6>
+                    <ul class="list-unstyled footer-links">
+                        <li><a href="#">Contact</a></li>
+                        <li><a href="#">Press</a></li>
+                        <li><a href="#">Careers</a></li>
+                        <li><a href="#">Support</a></li>
+                    </ul>
+                </div>
+                <div class="col-md-3">
+                    <h6 class="fw-bold mb-4">SOLUTIONS</h6>
+                    <ul class="list-unstyled footer-links">
+                        <li><a href="#">Learning Platforms</a></li>
+                        <li><a href="#">Features</a></li>
+                        <li><a href="#">Certifications</a></li>
+                    </ul>
+                </div>
+                <div class="col-md-3">
+                    <h6 class="fw-bold mb-4">OFFERS</h6>
+                    <ul class="list-unstyled footer-links">
+                        <li><a href="#">Academic Programs</a></li>
+                        <li><a href="#">Training Centers</a></li>
+                        <li><a href="#">Enterprise Solutions</a></li>
+                    </ul>
+                </div>
+                <div class="col-md-3 text-md-end">
+                    <div class="mb-4">
+                        <img src="assets/favicon.png" height="40" class="me-2" alt="Logo">
+                        <span class="fs-4 fw-bold align-middle">SoftSkin</span>
+                    </div>
+                    <div class="social-icons mb-4">
+                        <a href="#" class="text-white me-3"><i class="bi bi-twitter"></i></a>
+                        <a href="#" class="text-white me-3"><i class="bi bi-instagram"></i></a>
+                        <a href="#" class="text-white me-3"><i class="bi bi-youtube"></i></a>
+                        <a href="#" class="text-white"><i class="bi bi-facebook"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="border-top border-secondary pt-4 text-center">
+                <p class="mb-0 small opacity-50">SoftSkin Learning Project - Bootstrap 5 Assignment</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Bootstrap 5 JS Bundle -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+
+</html>
